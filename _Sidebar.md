@@ -1,4 +1,4 @@
-## [Home](Home)
+# [Home](Home)
 
 ## Views
 + [**Panel**](Home)
@@ -25,4 +25,4 @@
 + [**Modifier 1**](Home)
 + [**Modifier 2**](Home)
 + [**Examples**](Home)
-<br />
+
