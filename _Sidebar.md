@@ -1,7 +1,5 @@
 ### [Home](Home)
 
----
-
 ### Views
 + [**Panel**](Home)
   + [**Foreground**](Home)
