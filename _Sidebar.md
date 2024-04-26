@@ -1,9 +1,9 @@
-### [Home](Home)
+## [Home](Home)
 
 ---
 
-### Views
-+ #### [**Panel**](Home)
+## Views
++ [**Panel**](Home)
   + [**Foreground**](Home)
   + [**Background**](Home)
     + [**Non-library**](Home)
@@ -23,7 +23,7 @@
   + [**Bounds**](Home)
   + [**Examples**](Home)
 
-### Compose
+## Compose
 + [**Modifier 1**](Home)
 + [**Modifier 2**](Home)
 + [**Examples**](Home)
